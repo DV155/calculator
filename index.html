@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">Calculator</div>
+
+    <div class="result" id="result">0</div>
+
+    <table>
+      <tr>
+        <td><input type="button" value="7" class="global" id="btn-7"></td>
+        <td><input type="button" value="8" class="global" id="btn-8"></td>
+        <td><input type="button" value="9" class="global" id="btn-9"></td>
+        <td><input type="button" value="/" class="global" id="btn-divide"></td>
+      </tr>
+      <tr>
+        <td><input type="button" value="4" class="global" id="btn-4"></td>
+        <td><input type="button" value="5" class="global" id="btn-5"></td>
+        <td><input type="button" value="6" class="global" id="btn-6"></td>
+        <td><input type="button" value="*" class="global" id="btn-multiply"></td>
+      </tr>
+      <tr>
+        <td><input type="button" value="1" class="global" id="btn-1"></td>
+        <td><input type="button" value="2" class="global" id="btn-2"></td>
+        <td><input type="button" value="3" class="global" id="btn-3"></td>
+        <td><input type="button" value="-" class="global" id="btn-minus"></td>
+      </tr>
+      <tr>
+        <td colspan="2"><input type="button" value="0" class="global grey" id="btn-0"></td>
+        <td><input type="button" value="." class="global" id="btn-dot"></td>
+        <td rowspan="2"><input type="button" value="+" class="global plus" id="btn-plus"></td>
+      </tr>
+      <tr>
+        <td><input type="button" value="Del" class="global red white-text" id="btn-clear"></td>
+        <td colspan="2"><input type="button" value="=" class="global green white-text" id="btn-equals"></td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Script goes at the END so it runs after all HTML is loaded -->
+  <script src="main.js"></script>
+</body>
+</html>
